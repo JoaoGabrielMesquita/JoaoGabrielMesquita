@@ -1,89 +1,82 @@
 # Olá 👋, eu sou João Gabriel Mesquita
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-💻 Técnico em Informática  
-🇧🇷 Rio de Janeiro, Brasil
+<div align="center">
 
-Sou apaixonado por tecnologia, desenvolvimento web e criação de soluções digitais.  
-Atualmente estou estudando **Análise e Desenvolvimento de Sistemas** e desenvolvendo projetos pessoais para evoluir minhas habilidades em programação, banco de dados, interfaces modernas e sistemas úteis para o dia a dia.
+# 🚀 Desenvolvedor em Formação | ADS | Tecnologia
 
-Busco aprender cada vez mais, criar projetos reais e construir uma carreira sólida na área de tecnologia.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+ADS;Técnico+em+Informática;Criando+projetos+e+evoluindo+todos+os+dias" />
 
----
-
-## 🌐 Onde me encontrar
-
-<p align="left">
-  <a href="https://github.com/https://github.com/JoaoGabrielMesquita">
-    <img src="https://img.shields.io/badge/GitHub-SEU%20USUARIO-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/joão-gabriel-mesquita-98601b26a">
-    <img src="https://img.shields.io/badge/LinkedIn-João%20Gabriel%20Mesquita-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+</div>
 
 ---
 
-## 🧠 Sobre mim
+## 👨‍💻 Sobre mim
 
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas
-- 💻 Formado no Ensino Médio Técnico em Informática
-- 🌐 Interesse em desenvolvimento web e sistemas completos
-- 📊 Criando projetos como dashboards, sistemas administrativos e sites
-- 🤖 Interesse em inteligência artificial aplicada ao aprendizado
-- 📚 Sempre buscando aprender novas tecnologias
-- 🚀 Em busca de oportunidades na área de TI
-
----
-
-## 🛠️ Tecnologias que estou aprendendo
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-### Backend e Banco de Dados
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+🎓 Cursando **Análise e Desenvolvimento de Sistemas**  
+💻 Formação Técnica em **Informática**  
+📍 Rio de Janeiro - Brasil  
+🚀 Em busca de oportunidade na área de tecnologia  
+📚 Sempre estudando novas ferramentas  
+💡 Interesse em programação, IA, sites e sistemas
 
 ---
 
-## 🚀 Projetos que pretendo desenvolver
+## 🛠️ Tecnologias
 
-- 📊 Dashboard financeiro pessoal
-- 🛒 Sistema de carrinho de compras com PIX
-- 🧾 Painel administrativo de vendas
-- 🌐 Sites institucionais e responsivos
-- 🤖 Plataforma com IA para estudar inglês
-- 🎵 Sistema para traduzir frases e músicas em inglês
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,mysql,git,vscode,figma" />
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-AQUI&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-AQUI&layout=compact&theme=tokyonight" />
-</p>
+</div>
 
 ---
 
-## 💡 Objetivo
+## 📌 Projetos em andamento
 
-> "Aprender, praticar e evoluir todos os dias para me tornar um desenvolvedor cada vez melhor."
+✅ Dashboard Financeiro  
+✅ Sistema Administrativo  
+✅ Site de Estudos de Inglês com IA  
+✅ Loja Virtual com PIX  
+✅ Projetos para Portfólio
 
 ---
+
+## 📊 Estatísticas GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoaoGabrielMesquita&show_icons=true&theme=tokyonight&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoGabrielMesquita&layout=compact&theme=tokyonight"/>
+
+</div>
+
+---
+
+## 🌎 Contato
+
+<div align="center">
+
+<a href="https://linkedin.com/in/joão-gabriel-mesquita-98601b26a">
+<img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/JoaoGabrielMesquita">
+<img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+## 💭 Frase
+
+> "Pequenos avanços todos os dias constroem grandes resultados."
+
+---
+
+<div align="center">
 
 ⭐ Obrigado por visitar meu perfil!
+
+</div>
