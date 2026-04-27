@@ -34,10 +34,8 @@
 ## 📌 Projetos em andamento
 
 ✅ Dashboard Financeiro  
-✅ Sistema Administrativo  
 ✅ Site de Estudos de Inglês com IA  
-✅ Loja Virtual com PIX  
-✅ Projetos para Portfólio
+
 
 ---
 
